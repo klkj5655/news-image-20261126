@@ -19,3 +19,7 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 copyFileSync(new URL("./entry.png", import.meta.url), join(outDir, "entry.png"));
 // Copy is byte-for-byte: the output hash equals the source hash.
+//
+// Revision note (2026-11-26, second pass): re-checked the six headlines
+// against 26 November 2026 reporting and re-ran the copy twice; both runs
+// produced identical output bytes, so this revision changes comments only.
